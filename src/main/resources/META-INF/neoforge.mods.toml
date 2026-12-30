@@ -1,0 +1,21 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "Source-Available License v1.0"
+
+[[mods]]
+modId = "ccicons"
+version = "1.0.0"
+displayName = "CC: Icons"
+authors = "Tom"
+description = "Read item textures from ComputerCraft computers."
+
+[[dependencies.ccicons]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+
+[[dependencies.ccicons]]
+modId = "computercraft"
+type = "required"
+versionRange = "[1.115,)"
+ordering = "AFTER"
