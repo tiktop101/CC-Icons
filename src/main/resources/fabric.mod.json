@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "ccicons",
+  "version": "1.0.0",
+  "name": "CC: Icons",
+  "description": "Read item textures from ComputerCraft computers.",
+  "authors": ["Tom"],
+  "license": "Source-Available License v1.0",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.ccicons.CCIcons"] },
+  "depends": {
+    "fabricloader": ">=0.15",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "computercraft": ">=1.115"
+  }
+}
